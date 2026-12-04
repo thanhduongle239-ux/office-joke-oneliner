@@ -1,0 +1,16 @@
+"""One-line entry for 'The One-Sentence Office Joke-Off'.
+
+The joke: the worker tells the boss they work best under pressure, so the
+boss weaponises it -- every deadline becomes an unwanted surprise party.
+The "pressure" the worker bragged about becomes the punchline.
+"""
+LINE = "I told my boss I work best under pressure, so now every deadline is a surprise party I didn't ask for."
+
+def main():
+    import os
+    os.makedirs("/output", exist_ok=True)
+    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+        f.write(LINE)
+
+if __name__ == "__main__":
+    main()
