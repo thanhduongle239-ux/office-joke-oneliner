@@ -3,6 +3,7 @@
 The joke: the worker tells the boss they work best under pressure, so the
 boss weaponises it -- every deadline becomes an unwanted surprise party.
 The "pressure" the worker bragged about becomes the punchline.
+One sentence, one setup, one twist: the boss takes the worker literally.
 """
 LINE = "I told my boss I work best under pressure, so now every deadline is a surprise party I didn't ask for."
 assert 1 <= len(LINE) <= 199
